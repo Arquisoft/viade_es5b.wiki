@@ -1,0 +1,5 @@
+Creamos el POD, lugar que hará las funciones de servidor para nuestra app.
+Nuestro usuario, es decir, como nos hemos dado a conocer es "viade_es5b".
+
+Nuestra URL del POD es "https://viadees5b.inrupt.net"
+Nuestra WEB ID publica es "https://viadees5b.inrupt.net/profile/card#me"
