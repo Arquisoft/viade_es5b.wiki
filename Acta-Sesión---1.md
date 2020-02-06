@@ -27,5 +27,6 @@ Además, también se ha decidido qué miembros trabajarán en el frontend, y qu�
 En cuanto a las tareas de investigación, principalmente todos los miembros vamos a comenzar a investigar sobre el **framework React.js** así como acerca de la **tecnología SOLID**, aunque esta última se relacione más bien con el back-end.
 * Investigar sobre la instalación de un **POT Server**.
 * Comunicación con el **POT**.
+
 También será vital conocer cómo se integra el front-end con el back-end, así como su comunicación. Necesario conocer y entender como se ejecuta la aplicación dentro del entorno de desarrollo, y decidir cuál será ese entorno.
 Por último, una tarea de menor prioridad consistente en investigar sobre **Docker**, aunque de momento no es de gran importancia para el desarrollo inicial del proyecto.
