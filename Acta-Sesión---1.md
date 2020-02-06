@@ -8,7 +8,7 @@
 6. Pedro José Fernández Franco
 
 ## Acuerdo establecido
-Durante el acta de esta primera sesión, se tomó la decisión de delegar en **una sola persona** tanto la redacción del acta como su publicación en la Wiki del repositorio, en cada una de las sesiones, de tal forma que esta responsabilidad se va **rotando **entre los diferentes miembros del equipo (orden establecido según la lista de asistentes, en la cual no figura el último miembro que no pudo acudir a esta sesión)
+Durante el acta de esta primera sesión, se tomó la decisión de delegar en **una sola persona** tanto la redacción del acta como su publicación en la Wiki del repositorio, en cada una de las sesiones, de tal forma que esta responsabilidad se va **rotando**entre los diferentes miembros del equipo (orden establecido según la lista de asistentes, en la cual no figura el último miembro que no pudo acudir a esta sesión)
 En esta primera sesión, **Alejandro Flórez Muñiz** se ha encargado de redactar el acta en papel para luego publicarlo en la Wiki.
 
 ## Asignación del entorno de trabajo
