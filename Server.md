@@ -3,3 +3,6 @@ Nuestro usuario, es decir, como nos hemos dado a conocer es "viade_es5b".
 
 Nuestra URL del POD es "https://viadees5b.inrupt.net"
 Nuestra WEB ID publica es "https://viadees5b.inrupt.net/profile/card#me"
+
+Prueba publica: https://viadees5b.inrupt.net/public/Prueba.html
+Ejemplo de implementacion: 
