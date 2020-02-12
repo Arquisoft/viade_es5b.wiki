@@ -4,4 +4,6 @@ Previa: sudo apt-get asciidoctor
 3. asciidoctor x.adoc
 4. Deberia haber un documento x.html
 
+Como dar formato a los datos en ascciDoc: https://learnxinyminutes.com/docs/es-es/asciidoc-es/
+
 Mas Info: https://asciidoctor.org/docs/convert-documents/
