@@ -5,3 +5,5 @@ Nuestra URL del POD es "https://viadees5b.inrupt.net"
 Nuestra WEB ID publica es "https://viadees5b.inrupt.net/profile/card#me"
 
 Prueba publica: "https://viadees5b.inrupt.net/public/Prueba.html"
+
+Informacion sobre el servidor Solid: https://github.com/solid/node-solid-server
