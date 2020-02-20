@@ -13,3 +13,4 @@
 3. [Lucía Prado García](https://github.com/Arquisoft/viade_es5b/wiki/Luc%C3%ADa-Prado-Garc%C3%ADa)
 4. [Alejandro Iglesias Calvo](https://github.com/Arquisoft/viade_es5b/wiki/Alejandro-Iglesias-Calvo)
 5. [Alejandro Flórez Muñiz](https://github.com/Arquisoft/viade_es5b/wiki/Alejandro-Florez)
+6. [Francisco Barriocanal García] (https://github.com/Arquisoft/viade_es5b/wiki/Francisco-Barriocanal-García)
