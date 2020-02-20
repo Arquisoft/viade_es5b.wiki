@@ -12,3 +12,4 @@
 2. [Diego Marcos Pérez](https://github.com/Arquisoft/viade_es5b/wiki/Diego-Marcos-P%C3%A9rez)
 3. [Lucía Prado García](https://github.com/Arquisoft/viade_es5b/wiki/Luc%C3%ADa-Prado-Garc%C3%ADa)
 4. [Alejandro Iglesias Calvo](https://github.com/Arquisoft/viade_es5b/wiki/Alejandro-Iglesias-Calvo)
+5. [Alejandro Flórez Muñiz](https://github.com/Arquisoft/viade_es5b/wiki/Alejandro-Florez)
