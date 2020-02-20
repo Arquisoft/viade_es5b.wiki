@@ -9,8 +9,9 @@
 
 ## Aportaciones
 1. [Adnane Mouloud Larbi](https://github.com/Arquisoft/viade_es5b/wiki/Adnane-Mouloud-Larbi)
-2. [Diego Marcos Pérez](https://github.com/Arquisoft/viade_es5b/wiki/Diego-Marcos-P%C3%A9rez)
+2. [Pedro José Fernández Franco](https://github.com/Arquisoft/viade_es5b/wiki/Pedro-Jos%C3%A9-Fern%C3%A1ndez-Franco)
 3. [Lucía Prado García](https://github.com/Arquisoft/viade_es5b/wiki/Luc%C3%ADa-Prado-Garc%C3%ADa)
 4. [Alejandro Iglesias Calvo](https://github.com/Arquisoft/viade_es5b/wiki/Alejandro-Iglesias-Calvo)
 5. [Alejandro Flórez Muñiz](https://github.com/Arquisoft/viade_es5b/wiki/Alejandro-Florez)
 6. [Francisco Barriocanal García](https://github.com/Arquisoft/viade_es5b/wiki/Francisco-Barriocanal-García)
+7. [Diego Marcos Pérez](https://github.com/Arquisoft/viade_es5b/wiki/Diego-Marcos-P%C3%A9rez)
