@@ -10,3 +10,4 @@
 ## Aportaciones
 1. [Adnane Mouloud Larbi](https://github.com/Arquisoft/viade_es5b/wiki/Adnane-Mouloud-Larbi)
 2. [Diego Marcos Pérez](https://github.com/Arquisoft/viade_es5b/wiki/Diego-Marcos-P%C3%A9rez)
+3. [Lucía Prado García](https://github.com/Arquisoft/viade_es5b/wiki/Luc%C3%ADa-Prado-Garc%C3%ADa)
