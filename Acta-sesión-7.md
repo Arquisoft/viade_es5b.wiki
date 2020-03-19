@@ -1,4 +1,4 @@
-# Acta laboratorio 6:
+# Acta laboratorio 7:
 ## Participantes:
 * Diego Marcos Perez
 * Adnane Moulud Larbi 
