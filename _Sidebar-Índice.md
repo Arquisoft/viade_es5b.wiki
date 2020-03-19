@@ -7,7 +7,7 @@
 2. [Acta - 2](https://github.com/Arquisoft/viade_es5b/wiki/Acta-sesion-2)
 3. [Acta - 3](https://github.com/Arquisoft/viade_es5b/wiki/Acta-sesion-3)
 4. [Acta - 4](https://github.com/Arquisoft/viade_es5b/wiki/Acta-sesion-4)
-6. [Acta - 6](https://github.com/Arquisoft/viade_es5b/wiki/Acta-sesión-6)
+7. [Acta - 7](https://github.com/Arquisoft/viade_es5b/wiki/Acta-sesión-7)
 
 
 ## Aportaciones
