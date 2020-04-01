@@ -10,8 +10,10 @@
 * Implementación de la insercción de nuevos amigos en el POD
 * Implementación de listar rutas que me han compartido al POD
 * Implementación de compartir una ruta con el POD de un amigo
+* Implementación de la insercción de ficheros en el POD y vinculación con la ruta
+* Implementación de la insercción de comentarios en la ruta
+* Implementado el borrado en cascada de la ruta (solo archivos que me pertenecen y enlaces a la ruta en el pod del amigo)
 
 ## Documentación
 * Introduction
 * Solution Strategy
-* Revisada toda la documentación corrigiendo fotos mal enlazadas y bloques de texto sin cerrar
