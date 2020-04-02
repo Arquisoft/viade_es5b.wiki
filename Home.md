@@ -1,1 +1,3 @@
 ## Welcome to the viade_es5b wiki!
+Nuestra fantástica App es para compartir tu vivencias en el exterior, ahora mas útil que nunca puesto que no podemos salir...
+Con nuestra App puedes crear rutas, verlas, comentarlas, compartirlas, añadir fotografías...¡Todo para planear el viaje perfecto! ¡Todo con amigos!
