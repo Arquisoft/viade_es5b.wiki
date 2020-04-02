@@ -1,5 +1,5 @@
 # Acta de la sesión 9 (Segunda sesión en cuarentena por el COVID19)
-## Asistentes:
+## Asistentes
 * Diego Marcos Perez
 * Adnane Moulud Larbi
 * Pedro Jose Fernandez Franco
