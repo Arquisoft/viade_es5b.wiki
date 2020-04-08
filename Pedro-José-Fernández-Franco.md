@@ -13,7 +13,7 @@
 * Implementación de la insercción de ficheros en el POD y vinculación con la ruta
 * Implementación de la insercción de comentarios en la ruta
 * Implementado el borrado en cascada de la ruta (solo archivos que me pertenecen y enlaces a la ruta en el pod del amigo)
-
+* Implementación sistema de permisos de las rutas
 ## Documentación
 * Introduction
 * Solution Strategy
